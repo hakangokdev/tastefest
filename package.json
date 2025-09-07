@@ -1,0 +1,57 @@
+{
+  "name": "tastefest",
+  "version": "1.0.0",
+  "description": "A modern culinary event platform built with Next.js - Experience the world's finest culinary artistry",
+  "author": {
+    "name": "Hakan Gök",
+    "email": "hakan@example.com",
+    "url": "https://github.com/hakangokdev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hakangokdev/tastefest.git"
+  },
+  "homepage": "https://github.com/hakangokdev/tastefest#readme",
+  "bugs": {
+    "url": "https://github.com/hakangokdev/tastefest/issues"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "culinary",
+    "events",
+    "food",
+    "restaurant",
+    "chefs",
+    "booking"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": false,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "next": "15.5.2"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@tailwindcss/postcss": "^4",
+    "tailwindcss": "^4",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.2",
+    "@eslint/eslintrc": "^3"
+  }
+}
